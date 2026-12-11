@@ -31,8 +31,8 @@ export default defineConfig({
         short_name: "Bourbon Roam",
         description:
           "Learn bourbon, host live tastings, and score every pour together.",
-        theme_color: "#FFB000",
-        background_color: "#FFF3DC",
+        theme_color: "#7F430C",
+        background_color: "#F7F4EF",
         display: "standalone",
         start_url: "/",
         icons: [
