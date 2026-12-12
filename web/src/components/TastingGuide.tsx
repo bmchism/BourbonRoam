@@ -24,7 +24,7 @@ const V_LABEL: Record<string, string> = { best: "Best", ok: "OK", avoid: "Avoid"
 function Photo({ file, alt }: { file: string; alt: string }) {
   return (
     <img
-      src={`https://commons.wikimedia.org/wiki/Special:FilePath/${file}?width=900`}
+      src={file}
       alt={alt}
       loading="lazy"
       referrerPolicy="no-referrer"
@@ -51,7 +51,7 @@ export default function TastingGuide() {
         {/* Hero */}
         <div className="tg-hero">
           <div className="tg-photo">
-            <Photo file="Bourbon_barrels_aging.jpg" alt="Bourbon barrels aging in a rickhouse" />
+            <Photo file="/photos/tile2.webp" alt="Barrels aging in a cellar" />
           </div>
           <div className="tg-hero-text">
             <span className="kicker">Do a tasting</span>

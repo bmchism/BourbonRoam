@@ -6,8 +6,8 @@ import { PHOTOS } from "../data/process";
 import { styleGuides } from "../data/learn";
 
 const VIDEOS = [
-  { id: "Wq3HvFCgTfk", title: "Bourbon 101 — A Beginner's Guide" },
-  { id: "8wBfStXP6PE", title: "How to Taste Bourbon Like a Pro" },
+  { id: "G4GgYhsoJhk", title: "How bourbon is made — Charles Cowdery" },
+  { id: "kXn6-HJdJJA", title: "How to taste bourbon — with Fred Noe of Jim Beam" },
 ];
 
 export default function Learn() {
@@ -27,12 +27,12 @@ export default function Learn() {
         <figure className="learn-hero">
           <img
             src={PHOTOS.rickhouse}
-            alt="Bourbon barrels aging in a Kentucky rickhouse"
+            alt="Barrels resting in an aging cellar"
             loading="lazy"
             referrerPolicy="no-referrer"
             onError={(e) => { (e.currentTarget.closest("figure") as HTMLElement).style.display = "none"; }}
           />
-          <figcaption>Bourbon barrels aging in a rickhouse</figcaption>
+          <figcaption>Barrels resting in an aging cellar</figcaption>
         </figure>
 
         <div className="section-head">

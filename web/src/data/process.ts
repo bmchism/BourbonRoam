@@ -3,9 +3,9 @@ export type SceneId = "grain" | "mill" | "mash" | "ferment" | "distill" | "barre
 export interface ProcessStage { id: SceneId; n: number; title: string; tagline: string; body: string; facts: string[]; accent: string; photo?: string; credit?: string; }
 
 export const PHOTOS = {
-  grainfield: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&q=80&auto=format",
-  rickhouse: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=800&q=80&auto=format",
-  barrels: "https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?w=800&q=80&auto=format",
+  grainfield: "/photos/tile1.webp",
+  rickhouse: "/photos/tile2.webp",
+  barrels: "/photos/tile3.webp",
 };
 
 export const stages: ProcessStage[] = [
