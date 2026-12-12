@@ -223,7 +223,7 @@ export default function BottleDetail() {
           </span>
           <div className="brand">{bottle.name}</div>
           <div className="hero-sub">
-            {distillery?.name ?? bottle.distillery ?? bottle.producer} · {bottle.region}
+            {[distillery?.name ?? bottle.distillery ?? bottle.producer, bottle.region].filter(Boolean).join(" · ")}
           </div>
           <div className="stat-row">
             <div className="stat">

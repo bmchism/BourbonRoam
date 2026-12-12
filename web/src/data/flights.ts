@@ -1,5 +1,5 @@
 import type { Bottle } from "../types";
-import { bottleById } from "./bottles";
+import { getBottleSync } from "../lib/bottleStore";
 
 export interface Flight { id: string; title: string; subtitle: string; bottleIds: string[]; curated: boolean; }
 
@@ -12,7 +12,7 @@ export const curatedFlights: Flight[] = [
   { id: "under-40-all-stars", title: "Under $40 All-Stars", subtitle: "The best bourbons that won't break the bank.", bottleIds: ["buffalo-trace", "wild-turkey-101", "elijah-craig-small-batch", "1792-small-batch"], curated: true },
 ];
 
-export const bottlesForFlight = (f: Flight): Bottle[] => f.bottleIds.map((id) => bottleById(id)).filter((b): b is Bottle => Boolean(b));
+export const bottlesForFlight = (f: Flight): Bottle[] => f.bottleIds.map((id) => getBottleSync(id)).filter((b): b is Bottle => Boolean(b));
 
 const CURRENT = "bourbon.customFlight";
 export function saveCustomFlight(f: Flight) { localStorage.setItem(CURRENT, JSON.stringify(f)); }
