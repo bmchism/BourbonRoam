@@ -18,7 +18,7 @@ export default function AfBadge({ size = "sm", asLink = true, label = "Bottled-i
   );
   if (asLink) {
     return (
-      <Link to="/learn/what-is-bourbon" className={`af-badge af-${size}`} title={`${label} — 100 proof, single distillery, single season, aged 4+ years. A legal guarantee of authenticity. Tap to learn more.`}>
+      <Link to="/learn/what-is-bourbon" className={`af-badge af-${size}`} title={`${label}: 100 proof, single distillery, single season, aged 4+ years. A legal guarantee of authenticity. Tap to learn more.`}>
         {inner}
       </Link>
     );

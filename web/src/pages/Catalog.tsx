@@ -120,7 +120,7 @@ export default function Catalog() {
           <span className="kicker">The Catalog{live ? " · live" : ""}</span>
           <h1>Explore Bourbons</h1>
           <p>
-            {all.length} bottles across every style. Search, filter, and sort —
+            {all.length} bottles across every style. Search, filter, and sort, 
             the 🏛️ badge marks Bottled-in-Bond bottles.
           </p>
         </div>

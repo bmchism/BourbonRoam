@@ -13,8 +13,8 @@ const STEP_TINTS = ["var(--accent-1)", "var(--ink-soft)", "var(--primary)", "var
 import { FLAVOR_GROUPS as FLAVORS } from "./FlavorWheel";
 
 const GLASSES = [
-  { emoji: "🥃", name: "Glencairn / Copita", verdict: "best", note: "Tulip bowl and narrow rim funnel aroma straight to your nose — the bourbon standard." },
-  { emoji: "🍷", name: "Tulip snifter", verdict: "ok", note: "Works in a pinch — concentrates aroma reasonably well." },
+  { emoji: "🥃", name: "Glencairn / Copita", verdict: "best", note: "Tulip bowl and narrow rim funnel aroma straight to your nose: the bourbon standard." },
+  { emoji: "🍷", name: "Tulip snifter", verdict: "ok", note: "Works in a pinch: concentrates aroma reasonably well." },
   { emoji: "🥃", name: "Rocks / shot glass", verdict: "avoid", note: "Built for cocktails and shots, not nosing. Skip it for tasting." },
 ];
 const V_COLOR: Record<string, string> = { best: "var(--bourbon-deep)", ok: "var(--amber)", avoid: "var(--error)" };
@@ -99,7 +99,7 @@ export default function TastingGuide() {
             </div>
           ))}
         </div>
-        <p className="muted tg-note">Tip: color comes from the barrel, not additives — bourbon can't be color-adjusted. A deep mahogany usually means more years or a hotter rickhouse spot, but don't judge richness by color alone.</p>
+        <p className="muted tg-note">Tip: color comes from the barrel, not additives, bourbon can't be color-adjusted. A deep mahogany usually means more years or a hotter rickhouse spot, but don't judge richness by color alone.</p>
 
         {/* Glassware comparison */}
         <div className="section-head"><span className="kicker">Gear</span><h2>The Right Glass</h2></div>
@@ -141,7 +141,7 @@ export default function TastingGuide() {
         </div>
         {picked.size > 0 && (
           <motion.div className="tg-picked" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }}>
-            You flagged <strong>{picked.size}</strong> note{picked.size > 1 ? "s" : ""} — that's your tasting profile starting to form. 🌿
+            You flagged <strong>{picked.size}</strong> note{picked.size > 1 ? "s" : ""}. That's your tasting profile starting to form. 🌿
           </motion.div>
         )}
 
