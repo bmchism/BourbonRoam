@@ -6,8 +6,8 @@ import { PHOTOS } from "../data/process";
 import { styleGuides } from "../data/learn";
 
 const VIDEOS = [
-  { id: "G4GgYhsoJhk", title: "How bourbon is made — Charles Cowdery" },
-  { id: "kXn6-HJdJJA", title: "How to taste bourbon — with Fred Noe of Jim Beam" },
+  { id: "G4GgYhsoJhk", title: "How bourbon is made: Charles Cowdery" },
+  { id: "kXn6-HJdJJA", title: "How to taste bourbon: with Fred Noe of Jim Beam" },
 ];
 
 export default function Learn() {
@@ -19,7 +19,7 @@ export default function Learn() {
           <span className="kicker">Bourbon 101</span>
           <h1>Learn the Barrel</h1>
           <p>
-            What bourbon is, how it's made, and what sets each style apart —
+            What bourbon is, how it's made, and what sets each style apart, 
             the foundation for a great tasting.
           </p>
         </div>
@@ -43,7 +43,7 @@ export default function Learn() {
           <div className="journey-scene" style={{ display: "grid", placeItems: "center", fontSize: 44 }}>🥃</div>
           <div className="journey-body">
             <div className="journey-title">The Bourbon Tasting Method</div>
-            <p>Look, nose, taste, finish — a structured approach to any pour of bourbon.</p>
+            <p>Look, nose, taste, finish: a structured approach to any pour of bourbon.</p>
             <span className="journey-go">Learn to taste →</span>
           </div>
         </Link>
@@ -99,7 +99,7 @@ export default function Learn() {
           <div className="journey-scene" style={{ display: "grid", placeItems: "center", fontSize: 44 }}>🛢️</div>
           <div className="journey-body">
             <div className="journey-title">The 8-stage journey</div>
-            <p>Grain to glass — tap through an interactive, illustrated walkthrough of how bourbon is made.</p>
+            <p>Grain to glass: tap through an interactive, illustrated walkthrough of how bourbon is made.</p>
             <span className="journey-go">Start the journey →</span>
           </div>
         </Link>

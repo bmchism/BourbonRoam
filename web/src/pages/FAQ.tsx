@@ -16,7 +16,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What does “Bottled-in-Bond” mean?",
-    a: "Bottled-in-Bond is bourbon's gold standard, set by the Bottled-in-Bond Act of 1897: 100 proof, the product of one distillery and one distilling season, aged at least four years in a federally bonded warehouse. It's a legal guarantee of authenticity and provenance — and nothing but water may be added to proof it down. We label these expressions where verified.",
+    a: "Bottled-in-Bond is bourbon's gold standard, set by the Bottled-in-Bond Act of 1897: 100 proof, the product of one distillery and one distilling season, aged at least four years in a federally bonded warehouse. It's a legal guarantee of authenticity and provenance, and nothing but water may be added to proof it down. We label these expressions where verified.",
   },
   {
     q: "Are my tasting notes private?",

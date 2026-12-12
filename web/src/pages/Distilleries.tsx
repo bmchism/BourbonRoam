@@ -19,7 +19,7 @@ export default function Distilleries() {
         <div className="page-title">
           <span className="kicker">Meet the producers</span>
           <h1>Bourbon Distilleries</h1>
-          <p>From Buffalo Trace to Heaven Hill — the people and places behind the bottles.</p>
+          <p>From Buffalo Trace to Heaven Hill, the people and places behind the bottles.</p>
         </div>
 
         <div className="chips">
